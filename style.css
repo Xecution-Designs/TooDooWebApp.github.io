@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-color: #bf9f93;
+}
+
+.top_section {
+    width: 200px;
+    height: 100px;
+
+    margin: 24px auto;
+}
+
+#new_button {
+    width: 150px;
+    height: 60px;
+
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+
+    border: none;
+    border-radius: 10px;
+
+    box-shadow: 0px 10px 50px 10px;
+
+    background-color: #debf71;
+}
+
+#notes_area {
+    width: 1500px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 500px 500px 500px;
+    grid-template-rows: 500px 500px 500px;
+}
+
+#note {
+    animation: 0.35s ease-out 0s 1 notes_load;
+}
+
+footer {
+    text-align: center;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+@keyframes notes_load {
+    0% {
+        transform: scale(0%);
+    }
+
+    90% {
+        transform: scale(110%);
+    }
+
+    100% {
+        transform: scale(100%);
+    }
+}
